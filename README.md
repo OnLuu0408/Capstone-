@@ -1,5 +1,5 @@
 # Capstone-
-https://youtu.be/H9pFBtfA_Pg
+[https://youtu.be/H9pFBtfA_Pg](https://youtu.be/H9pFBtfA_Pg)
 
 install package: pip install pandas matplotlib seaborn, 
 open capstone folder in terminal (make sure capstone_accounting.csv is there in data folder), 
